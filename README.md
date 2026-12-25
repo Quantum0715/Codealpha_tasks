@@ -1,4 +1,4 @@
-# Codealpha Tasks
+<h1 align="center">Codealpha Tasks</h1>
 
 A collection of three complete web projects: Rekor/OS, TransFlowStudio, and VelvetFAQ.
 
