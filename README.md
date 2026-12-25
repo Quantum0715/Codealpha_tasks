@@ -21,6 +21,8 @@ A collection of three complete web projects: Rekor/OS, TransFlowStudio, and Velv
 
 This repository contains three independent, browser-first applications built for object detection and tracking, AI-assisted language translation, and privacy-focused FAQ/document intelligence.
 
+**Live demos:** [Rekor/OS](https://rekor-os.lovable.app/) · [TransFlowStudio](https://transflowstudio-ms.vercel.app/) · [VelvetFAQ](https://velvet-ms.vercel.app/)
+
 | Project | Purpose |
 |---|---|
 | [Rekor/OS](./rekor/) | Browser-based multi-object detection and tracking for uploaded or live video |
