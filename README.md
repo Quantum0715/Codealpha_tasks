@@ -1,5 +1,9 @@
 <h1 align="center">Codealpha Tasks</h1>
 
+<p align="center">
+  <img src="./assets/GitHub_Repositories_Neon_Banner.png" alt="Codealpha Tasks Repositories" width="100%" />
+</p>
+
 A collection of three complete web projects: Rekor/OS, TransFlowStudio, and VelvetFAQ.
 
 ## Table of Contents
