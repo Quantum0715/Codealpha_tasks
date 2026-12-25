@@ -8,6 +8,8 @@
   <img src="./docs/banner.png" alt="TransFlowStudio — Precision translation engineered for real work" width="100%" />
 </p>
 
+<p align="center"><strong>Live Demo:</strong> <a href="https://transflowstudio-ms.vercel.app/">https://transflowstudio-ms.vercel.app/</a></p>
+
 <p align="center">
   <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" alt="React 19" /></a>
   <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white" alt="TypeScript 7" /></a>

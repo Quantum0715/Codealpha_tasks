@@ -10,6 +10,8 @@
 
 <img src="./public/assets/aistudio/cleaned-velvetFAQ_fea0f04d.png" alt="VelvetFAQ — Zero-PII Guarded FAQ Intelligence Banner" width="100%" />
 
+<p align="center"><strong>Live Demo:</strong> <a href="https://velvet-ms.vercel.app/">https://velvet-ms.vercel.app/</a></p>
+
 <br /><br />
 
 <!-- Tech Stack Badges -->
