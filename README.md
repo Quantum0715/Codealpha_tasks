@@ -25,9 +25,9 @@ This repository contains three independent, browser-first applications built for
 
 | Project | Purpose |
 |---|---|
-| [Rekor/OS](./rekor/) | Browser-based multi-object detection and tracking for uploaded or live video |
-| [TransFlowStudio](./transflow/) | AI language translation and writing studio supporting 42 languages |
-| [VelvetFAQ](./velvet/) | Secure AI FAQ assistant with document and image RAG |
+| [Rekor OS (Object Detection and Tracking)](<./Rekor OS ( Object Detection and Tracking )/>) | Browser-based multi-object detection and tracking for uploaded or live video |
+| [TransFlowStudio (Language Translation Tool)](<./TransFlowStudio ( Language Translation Tool )/>) | AI language translation and writing studio supporting 42 languages |
+| [VelvetFAQ (Chatbot for FAQs)](<./VelvetFAQ ( Chatbot for FAQs )/>) | Secure AI FAQ assistant with document and image RAG |
 
 ## Projects
 
@@ -43,7 +43,7 @@ This repository contains three independent, browser-first applications built for
 - Persistent multi-object tracking
 - Side-by-side review and annotated exports
 
-[Project README](./rekor/README.md)
+[Project README](<./Rekor OS ( Object Detection and Tracking )/README.md>)
 
 ### TransFlowStudio
 
@@ -57,7 +57,7 @@ This repository contains three independent, browser-first applications built for
 - Voice input and text-to-speech
 - Local history, saved phrases, and CSV/TXT export
 
-[Project README](./transflow/README.md)
+[Project README](<./TransFlowStudio ( Language Translation Tool )/README.md>)
 
 ### VelvetFAQ
 
@@ -71,7 +71,7 @@ This repository contains three independent, browser-first applications built for
 - OpenRouter free-model automatic failover
 - Browser-local conversation history
 
-[Project README](./velvet/README.md)
+[Project README](<./VelvetFAQ ( Chatbot for FAQs )/README.md>)
 
 ## Project Workflows
 
@@ -121,11 +121,11 @@ flowchart LR
 ```text
 Codealpha_tasks/
 ├── README.md
-├── rekor/
+├── Rekor OS ( Object Detection and Tracking )/
 │   └── README.md
-├── transflow/
+├── TransFlowStudio ( Language Translation Tool )/
 │   └── README.md
-└── velvet/
+└── VelvetFAQ ( Chatbot for FAQs )/
     └── README.md
 ```
 
